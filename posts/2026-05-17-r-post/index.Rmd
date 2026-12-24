@@ -1,20 +1,45 @@
 ---
-title: "R Markdown Post"
+title: "North Carolina Warbler Breeding Phenology"
 format: html
 ---
 
-```{r setup, include=FALSE}
-knitr::opts_chunk$set(echo = TRUE)
+```{r setup, include=FALSE, message=TRUE, warning=TRUE}
+setwd("~/Code/NCBA/resources")
+if(!require(here)) install.packages(
+  "here", repos = "http://cran.us.r-project.org")
+source(here("resources", "ncba_functions.R"))
+
+knitr::opts_knit$set(root.dir = rprojroot::find_rstudio_root_file())
+library(auk)
+knitr::opts_chunk$set(
+  echo = TRUE,
+  warning = FALSE,
+  message = FALSE)
+```
+
+```{r get-data}
+records <- get_observations(species = "Black-throated Blue Warbler",
+                            database = "EBD",
+                            project = "EBIRD_ATL_NC",
+                            EBD_fields_only = FALSE) %>%
+  to_EBD_format(drop = FALSE) %>%
+  auk_unique()
+```
+```{r}
+records
 ```
 
 ## Summary
 
-This is a starter R Markdown post in your Quarto site.
+This post explores the breeding phenology of the North Carolina Warblers.
 
 ## Example plot
 
-```{r pressure-plot}
-plot(pressure)
-```
+```{r phenology-plot, echo=FALSE}
+length(records)
+breeding_boxplot(species = "Black-throated Blue Warbler", 
+                 data = records, 
+                 type = "non-interactive")
+                 ```
 
 ![](plot.png)
