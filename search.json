@@ -1,44 +1,44 @@
 [
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "This website features personal projects that utilize knowledge and skills that I gained from 25 years of involvement in research on wildlife ecology (mostly birds) and conservation biogeography. I’m interested in how public datasets can be tapped to answer basic questions about where species occur and changes in landscapes and species distributions.\nI carefully consider the spatial extents and resolutions of individual projects as they relate to relevance for human perspectives and decision making, because the results of spatial investigations are often sensitive to the level of analysis. I am primarily focused on the area where I live (Carrboro, NC), but also explore questions at ecoregional, state, and national levels.\nNathan M. Tarr\n\nUse of AI\nI use AI tools for convenience and assistance with technical challenges. However, any writing or content on this website has been crafted by me and represents my opinions, judgement, and assessments.\n\n\nConnect\n\nWebsite\nMastadon\nGitHub\nORCID\nEmail: Click to reveal email"
-  },
-  {
-    "objectID": "posts/2026-05-16-python-post/index.html",
-    "href": "posts/2026-05-16-python-post/index.html",
-    "title": "Python Notebook Post",
-    "section": "",
-    "text": "This notebook is part of the Patchmosaic Quarto website.\n\nimport pandas as pd\nfrom pathlib import Path\n\ndata_path = Path('data.csv')\ndf = pd.read_csv(data_path)\ndf\n\n\ndf.plot(x='category', y='value', kind='bar', legend=False, title='Values by Category')"
-  },
-  {
-    "objectID": "posts/2026-05-17-r-post/index.html",
-    "href": "posts/2026-05-17-r-post/index.html",
-    "title": "R Markdown Post",
-    "section": "",
-    "text": "This is a starter R Markdown post in your Quarto site."
-  },
-  {
-    "objectID": "posts/2026-05-17-r-post/index.html#summary",
-    "href": "posts/2026-05-17-r-post/index.html#summary",
-    "title": "R Markdown Post",
-    "section": "",
-    "text": "This is a starter R Markdown post in your Quarto site."
-  },
-  {
-    "objectID": "posts/2026-05-17-r-post/index.html#example-plot",
-    "href": "posts/2026-05-17-r-post/index.html#example-plot",
-    "title": "R Markdown Post",
-    "section": "Example plot",
-    "text": "Example plot\n\nplot(pressure)"
-  },
-  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Home",
     "section": "",
-    "text": "Latest posts\n\nPython Notebook Post\nR Markdown Post"
+    "text": "Latest Posts\n\nSpotted Lanternfly in North Carolina\nR Markdown Post"
+  },
+  {
+    "objectID": "posts/2026-12-23-lanternfly/index.html",
+    "href": "posts/2026-12-23-lanternfly/index.html",
+    "title": "Spotted Lanternfly Observation Records in North Carolina",
+    "section": "",
+    "text": "Spotted Lanternfly Lycorma delicatula Observation Records from GBIF.org for North Carolina, USA\n\n\n493 records were available for North Carolina on 12/22/2026.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCitations-- \nWhen using this dataset please use the following citation and pay attention to the rights documented in rights.txt:\niNaturalist contributors, iNaturalist (2026). iNaturalist Research-grade Observations. iNaturalist.org. Occurrence dataset https://doi.org/10.15468/ab3s5x accessed via GBIF.org on 2026-12-24.\n\nRights-- \nDataset: iNaturalist Research-grade Observations \nRights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode\n\nGBIF download key-- \n0016165-261214114630708\n\n\n\n\niNaturalist users who have identified Spotted Lanternfly records\n&lt;NA&gt;, Abbi Rachele, Abby, Abby H, AdrianAndreescu, Adrien Cholula, Adrienne Collins, Adrienne van den Beemt\nAeran Coughlin, Al Amaya, Alejandro Zayas-Ramos, Alex, Alex Imán, Alexis Dodd, Ali, Alison Northup\nAllen Hurlbert, Andrew Keziah, Ann Walter-Fromson, Anthony J. Mills, Aqkslsoszn, Archer Jones, Ari Puentes, Audrey Lewis\nAustin Speas, Ben Sears, Brandon Wheeler, Bryan Raynor, Byram Sewell, Cameron Cooper, Carole Bloom, Caroline Wolfe-Merritt\nCharity Trivett, Cheese n' Quackers, Cheri Thomas, Cherie Westmoreland, Chris Lopez, Cody Finney, Colby Hendrix, Colby Main\nCqkramer, Daniah, Daniel Washburn, Drew Morris, Emily, Eric Williams, Erica Keller, Erin W\nErthyW, Evan Lecnar, Fiona Mulcahy, Grace Love, Griffin Malcolm, Haillie D., Haley Shaffer, Hollow\nHugo and Theo Stewart, Isabella Castaneda, Izzy Sheppard, J Digital, Jacob Simon, Jake Anderson, James D., Jamie Simancas\nJason, Jasper Doyle, Jay Fant, Jeremy, Jessica Stalvey, Jessica Tate, John Metzger, Joli Pizzo\nJonathan Beltz, Jonathan Neal, Joseph Felts, Josh, Josh Baker, Josh Webb, Justin Johnson, Kathy Osborne\nKenny Goodman, Koleman Chang, Kyle Kittelberger, Kyle Price, Larry Chen, Leah Haynes, Lela G, Lily\nLucas Pittman, Lucy Hook, Lynn Vanhoy, M. Rodgers, MBowman, MLE, Maddox G, Mary Spain\nMatt Bertone, Matt Spangler, Matt Webb, Matthew Guilin, Michael Parsons, Milos, Miluiel Erynion, Miranda Tisdale\nMothmate, Mycheal Warner, Nat, Nat Blackford, Nathan, Nitza Arámbula, O. Zerrillo, Patrick “Redsoxpat88” Fraser\nPatti Hinson, Philip Paige, Philip Woods, Phillip Harpootlian, Phoebe, Randy Emmitt, Robby Deans, Rosemary Foster\nRyan Bravo, Ryan Goodman, S T, Sarah B, Sarah S. McBride, Shane Sherwood, Sherri van der Wege, Sheza Subhani\nSho Haggerty, Spencer Pearson, Stella Tea, Stormwater SMART, Stuart MacMillan, Susan McIntyre, The ADHD Animal Guy, TonyT\nValerie, Vinaya Rao, Virlon Sawyers, Whitney Taylor, Will Cook, Windsor Aguirre, Yoofi, Zack Dahlin\naapel67, aashle, abeck365, adfloyd, aether_leviathan, ahwalnutcove1994-2023, airyfairylillian, alamance_nc\nalex cross, alexruthnc99, ana_pierina, anajay, andrealumpkin, attidae, bardowl3, bark108\nbasilbittern, bearlove33, becfinch, beck, blackcappednocap, bugsinthesystem, buhnahners, bullmunk\nbvr8440, calebborneo, carmellaaa, caseyfmoore, ccyates, cdanl2, cfever, chandleus\ncharhawks, charliemosley2008, christine, christineriver, clanokeefe, critterculture, ctvass, cwitherspoon\ndanidego, davemaci, dawnotd14, dcarter161, dixonautumn22, doodlebug072866, dregaddy145, dungbeetle31\ndurpyherpe, earthluke4736, eel_nc, eeobrien2, ejackson23, elam101, eleyamsic, elises9009\neric555, esann123, eternallyastray, ferclags29, fgamado, finzfanatic54, forsyth_nc, frank...\nfunnystuff2495, gabbyseefeldt, galaticmatt, garlanded, gdforren, gesrocks, groobermcautumn, guilford_nc\ngursimrank, hanoldaa, hardingerchris, huduffy, hunterlsss, isaacbuggers, isabella_i49, isidrom\nizzycats06, j_gemperline, jaredbugosh, jbello14, jchontal, jdh8y, jdhole, jengogo\njennyrenzoschke, jeremylewisthor, jfox16, jknew, john_jarvis_iii, jon4257, jpfulp, jtdriver\njuanmarroquin, julielovesbugs14, k8thegr8, kacnaturenerd, kadeemgilbert, kai-s, kallymorris, katrous\nkay_march, kcasey4, kendallfish, kindymycin, kleptosomehelp, kristenturner, la4clay, lanternfish85\nleeeaah, lfinn1050, lin lin, lisachurch, ljones618, lovely_scarab, magicturtle, marcvonamsberg\nmarilynkyei1, marygracewick, marylouwhite, maryvaneggy, maya2020, mechaffeine, meemo, messmartick\nmgendle, miajiang-y, michaelmchugh, mijoutside, milhousev1, missgigianne, mkalyuz0, mollisonbeth\nmonstertruckbattle, morganlovesbugs, mr_eyzs, mtylermabe, mw1rtz, nancylightfoot, nash_nc, nategainer\nnatureratqueen, nctrekkers, neumannjf, niahc, nwest10, onyxxx, oschapmn, paintdragon\npantsorama, paucelis, pencogydd, prayingmantis920, prestontruett, riley-purgason, roamingbeth, shammwow\nshariburrell, shieldmaidenofmacfie, shoelace_mcgee, sightandsounds, speedy, stevensp, strszk, suchosauros\ntca12345, texotics, tprop12, trisherpa92, tritra, tsqaaalarab, uncgnocturnalinsectbiodiversity, vabelle\nwathog, weezy65, wheellbug, wherenextnyc, wildernesswind, wildonesr, willhorton, wkelly63\nwrenbear, yaodaniel, zsmcdermott"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "This website features personal projects that utilize knowledge and skills that I gained from 25 years of involvement in research on wildlife ecology (mostly birds) and conservation biogeography. I’m interested in how public datasets can be tapped to answer basic questions about where species occur and changes in landscapes and species distributions.\nI carefully consider the spatial extents and resolutions of individual projects as they relate to relevance for human perspectives and decision making, because the results of spatial investigations are often sensitive to the level of analysis. I am primarily focused on the area where I live (Carrboro, NC), but also explore questions at ecoregional, state, and national levels.\nNathan M. Tarr\n\nUse of AI\nI use AI tools for convenience and assistance with technical challenges. However, any writing or content on this website has been crafted by me and represents my opinions, judgement, and assessments.\n\n\nConnect\n\nWebsite\nMastodon\nGitHub\nORCID\nEmail: Click to reveal email"
+  },
+  {
+    "objectID": "posts/2026-05-17-r-post/index.html",
+    "href": "posts/2026-05-17-r-post/index.html",
+    "title": "North Carolina Warbler Breeding Phenology",
+    "section": "",
+    "text": "records &lt;- get_observations(species = \"Black-throated Blue Warbler\",\n                            database = \"EBD\",\n                            project = \"EBIRD_ATL_NC\",\n                            EBD_fields_only = FALSE) %&gt;%\n  to_EBD_format(drop = FALSE) %&gt;%\n  auk_unique()\nrecords"
+  },
+  {
+    "objectID": "posts/2026-05-17-r-post/index.html#summary",
+    "href": "posts/2026-05-17-r-post/index.html#summary",
+    "title": "North Carolina Warbler Breeding Phenology",
+    "section": "Summary",
+    "text": "Summary\nThis post explores the breeding phenology of the North Carolina Warblers."
+  },
+  {
+    "objectID": "posts/2026-05-17-r-post/index.html#example-plot",
+    "href": "posts/2026-05-17-r-post/index.html#example-plot",
+    "title": "North Carolina Warbler Breeding Phenology",
+    "section": "Example plot",
+    "text": "Example plot"
   }
 ]
