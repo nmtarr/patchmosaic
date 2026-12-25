@@ -7,9 +7,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="dcterms.date" content="2026-12-23">
-<meta name="description" content="An interactive-style map and summary of GBIF.org records for spotted lanternfly observations in North Carolina.">
 
-<title>Spotted Lanternfly Observation Records in North Carolina – Patch Mosaic</title>
+<title>Spotted Lanternfly Lycorma delicatula Observations from GBIF.org for North Carolina, USA – Patch Mosaic</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -48,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-eda6d349c1577040fd99b649042f7ccb.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-294c318918178e6644cc5b7826cf49fd.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -132,33 +131,17 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-   
-  <ul>
-  <li><a href="#spotted-lanternfly-lycorma-delicatula-observation-records-from-gbif.org-for-north-carolina-usa" id="toc-spotted-lanternfly-lycorma-delicatula-observation-records-from-gbif.org-for-north-carolina-usa" class="nav-link active" data-scroll-target="#spotted-lanternfly-lycorma-delicatula-observation-records-from-gbif.org-for-north-carolina-usa">Spotted Lanternfly <em>Lycorma delicatula</em> Observation Records from GBIF.org for North Carolina, USA</a></li>
-  </ul>
-</nav>
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+        
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Spotted Lanternfly Observation Records in North Carolina</h1>
-  <div class="quarto-categories">
-    <div class="quarto-category">wildlife</div>
-    <div class="quarto-category">invasive species</div>
-    <div class="quarto-category">North Carolina</div>
-  </div>
-  </div>
-
-<div>
-  <div class="description">
-    An interactive-style map and summary of GBIF.org records for spotted lanternfly observations in North Carolina.
-  </div>
+<h1 class="title">Spotted Lanternfly <em>Lycorma delicatula</em> Observations from GBIF.org for North Carolina, USA</h1>
 </div>
+
 
 
 <div class="quarto-title-meta">
@@ -179,14 +162,41 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="spotted-lanternfly-lycorma-delicatula-observation-records-from-gbif.org-for-north-carolina-usa" class="level1">
-<h1>Spotted Lanternfly <em>Lycorma delicatula</em> Observation Records from GBIF.org for North Carolina, USA</h1>
-<div id="915463cc" class="cell" data-execution_count="2">
+<div id="b759f9bc" class="cell" data-execution_count="11">
+<div class="cell-output cell-output-error">
+<div class="ansi-escaped-output">
+<pre><span class="ansi-red-fg">---------------------------------------------------------------------------</span>
+<span class="ansi-red-fg">FileNotFoundError</span>                         Traceback (most recent call last)
+Cell <span class="ansi-green-fg">In[11], line 17</span>
+<span class="ansi-green-fg ansi-bold">     12</span> pd<span style="color:rgb(98,98,98)">.</span>set_option(<span style="color:rgb(175,0,0)">'</span><span style="color:rgb(175,0,0)">display.max_rows</span><span style="color:rgb(175,0,0)">'</span>, <span style="color:rgb(98,98,98)">200</span>)
+<span class="ansi-green-fg ansi-bold">     14</span> <span style="font-style:italic;color:rgb(95,135,135)"># Source data is intentionally external to this repository.</span>
+<span class="ansi-green-fg ansi-bold">     15</span> <span style="font-style:italic;color:rgb(95,135,135)"># Load LANTERNFLY_DB and US_STATES_SHP from the repository .env file.</span>
+<span class="ansi-green-fg ansi-bold">     16</span> env_file <span style="color:rgb(98,98,98)">=</span> <span style="color:rgb(0,135,0)">next</span>(
+<span class="ansi-green-fg">---&gt; 17</span>     (directory <span style="color:rgb(98,98,98)">/</span> <span style="color:rgb(175,0,0)">"</span><span style="color:rgb(175,0,0)">.env</span><span style="color:rgb(175,0,0)">"</span> <span style="font-weight:bold;color:rgb(0,135,0)">for</span> directory <span style="font-weight:bold;color:rgb(175,0,255)">in</span> (<span class="ansi-yellow-bg">Path</span><span style="color:rgb(98,98,98)" class="ansi-yellow-bg">.</span><span class="ansi-yellow-bg">cwd</span><span class="ansi-yellow-bg">(</span><span class="ansi-yellow-bg">)</span>, <span style="color:rgb(98,98,98)">*</span>Path<span style="color:rgb(98,98,98)">.</span>cwd()<span style="color:rgb(98,98,98)">.</span>parents)
+<span class="ansi-green-fg ansi-bold">     18</span>      <span style="font-weight:bold;color:rgb(0,135,0)">if</span> (directory <span style="color:rgb(98,98,98)">/</span> <span style="color:rgb(175,0,0)">"</span><span style="color:rgb(175,0,0)">.env</span><span style="color:rgb(175,0,0)">"</span>)<span style="color:rgb(98,98,98)">.</span>is_file()),
+<span class="ansi-green-fg ansi-bold">     19</span>     <span style="font-weight:bold;color:rgb(0,135,0)">None</span>,
+<span class="ansi-green-fg ansi-bold">     20</span> )
+<span class="ansi-green-fg ansi-bold">     21</span> <span style="font-weight:bold;color:rgb(0,135,0)">if</span> env_file:
+<span class="ansi-green-fg ansi-bold">     22</span>     <span style="font-weight:bold;color:rgb(0,135,0)">for</span> line <span style="font-weight:bold;color:rgb(175,0,255)">in</span> env_file<span style="color:rgb(98,98,98)">.</span>read_text()<span style="color:rgb(98,98,98)">.</span>splitlines():
+
+File <span class="ansi-green-fg">/opt/miniconda3/envs/wrangler103/lib/python3.10/pathlib.py:993</span>, in <span class="ansi-cyan-fg">Path.cwd</span><span class="ansi-blue-fg">(cls)</span>
+<span class="ansi-green-fg ansi-bold">    988</span> <span style="color:rgb(175,0,255)">@classmethod</span>
+<span class="ansi-green-fg ansi-bold">    989</span> <span style="font-weight:bold;color:rgb(0,135,0)">def</span><span style="color:rgb(188,188,188)"> </span><span style="color:rgb(0,0,255)">cwd</span>(<span style="color:rgb(0,135,0)">cls</span>):
+<span class="ansi-green-fg ansi-bold">    990</span> <span style="color:rgb(188,188,188)">    </span><span style="font-style:italic;color:rgb(175,0,0)">"""Return a new path pointing to the current working directory</span>
+<span class="ansi-green-fg ansi-bold">    991</span> <span style="font-style:italic;color:rgb(175,0,0)">    (as returned by os.getcwd()).</span>
+<span class="ansi-green-fg ansi-bold">    992</span> <span style="font-style:italic;color:rgb(175,0,0)">    """</span>
+<span class="ansi-green-fg">--&gt; 993</span>     <span style="font-weight:bold;color:rgb(0,135,0)">return</span> <span style="color:rgb(0,135,0)">cls</span>(<span style="color:rgb(0,135,0)" class="ansi-yellow-bg">cls</span><span style="color:rgb(98,98,98)" class="ansi-yellow-bg">.</span><span class="ansi-yellow-bg">_accessor</span><span style="color:rgb(98,98,98)" class="ansi-yellow-bg">.</span><span class="ansi-yellow-bg">getcwd</span><span class="ansi-yellow-bg">(</span><span class="ansi-yellow-bg">)</span>)
+
+<span class="ansi-red-fg">FileNotFoundError</span>: [Errno 2] No such file or directory</pre>
+</div>
+</div>
+</div>
+<div id="915463cc" class="cell">
 <div class="cell-output cell-output-stdout">
 <pre><code>493 records were available for North Carolina on 12/22/2026.</code></pre>
 </div>
 </div>
-<div id="0fcf84df" class="cell" data-execution_count="3">
+<div id="0fcf84df" class="cell">
 <div class="cell-output cell-output-display">
 <div>
 <figure class="figure">
@@ -195,7 +205,7 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div>
 </div>
-<div id="9c617a4f" class="cell" data-execution_count="4">
+<div id="9c617a4f" class="cell">
 <div class="cell-output cell-output-display">
 <div>
 <figure class="figure">
@@ -204,7 +214,7 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div>
 </div>
-<div id="a0c67365" class="cell" data-execution_count="5">
+<div id="a0c67365" class="cell">
 <div class="cell-output cell-output-display">
 <div>
 <figure class="figure">
@@ -213,22 +223,22 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div>
 </div>
-<div id="6f199838" class="cell" data-execution_count="6">
+<div id="6f199838" class="cell">
 <div class="cell-output cell-output-stdout">
 <pre><code>
-Citations-- 
+Records were acquired with the following GBIF download key:
+https://www.gbif.org/occurrence/download/0016165-261214114630708
+
+Citations:
 When using this dataset please use the following citation and pay attention to the rights documented in rights.txt:
 iNaturalist contributors, iNaturalist (2026). iNaturalist Research-grade Observations. iNaturalist.org. Occurrence dataset https://doi.org/10.15468/ab3s5x accessed via GBIF.org on 2026-12-24.
 
-Rights-- 
+Rights:
 Dataset: iNaturalist Research-grade Observations 
-Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
-
-GBIF download key-- 
-0016165-261214114630708</code></pre>
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode</code></pre>
 </div>
 </div>
-<div id="da48cf35" class="cell" data-execution_count="7">
+<div id="da48cf35" class="cell">
 <div class="cell-output cell-output-stdout">
 <pre><code>iNaturalist users who have identified Spotted Lanternfly records
 &lt;NA&gt;, Abbi Rachele, Abby, Abby H, AdrianAndreescu, Adrien Cholula, Adrienne Collins, Adrienne van den Beemt
@@ -277,7 +287,6 @@ wrenbear, yaodaniel, zsmcdermott</code></pre>
 </div>
 
 
-</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
