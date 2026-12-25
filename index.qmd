@@ -1,6 +1,9 @@
 ---
-title: "Home"
+title: "Patch Mosaic Blog"
+author: "Nathan M. Tarr"
 ---
+
+This blog explores what public biodiversity and environmental data can tell us about wildlife, landscapes, and conservation, with a focus on North Carolina. [More about me](about.qmd).
 
 # Latest Posts
 
