@@ -17,8 +17,6 @@ website:
         menu:
           - href: posts/2026-12-23-lanternfly/index.ipynb
             text: Spotted Lanternfly in North Carolina
-          - href: posts/2026-05-16-python-post/index.ipynb
-            text: Python Notebook Post
           - href: posts/2026-05-17-r-post/index.Rmd
             text: R Markdown Post
 
