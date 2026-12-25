@@ -4,5 +4,6 @@ title: "Home"
 
 # Latest Posts
 
+- [Spotted Lanternfly in North Carolina](posts/2026-12-23-lanternfly/index.ipynb)
 - [Python Notebook Post](posts/2026-05-16-python-post/index.ipynb)
 - [R Markdown Post](posts/2026-05-17-r-post/index.Rmd)

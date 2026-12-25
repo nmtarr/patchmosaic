@@ -6,6 +6,9 @@ _site/
 __pycache__/
 *.pyc
 _freeze/
+*.sqlite
+*.sqlite3
+.env
 
 /.quarto/
 **/*.quarto_ipynb

@@ -12,7 +12,7 @@ I use AI tools for convenience and assistance with technical challenges. However
 
 # Connect
 - [Website](https://nmtarr.wordpress.ncsu.edu/)
-- [Mastadon](https://birdon.social/@patchmosaic)
+- [Mastodon](https://birdon.social/@patchmosaic)
 - [GitHub](https://github.com/nmtarr)
 - [ORCID](https://orcid.org/0000-0003-2925-8948)
-- Email: <a href="javascript:void(0)" onclick="this.href='mailto:' + ['patchmosiac','icloud.com'].join('@')">Click to reveal email</a>
+- Email: <a href="javascript:void(0)" onclick="this.href='mailto:' + ['patchmosaic','icloud.com'].join('@')">Click to reveal email</a>
