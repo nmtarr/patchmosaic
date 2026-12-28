@@ -1,12 +1,12 @@
 :root {
-  --pm-text: #222;
-  --pm-muted: #666;
-  --pm-accent: #a6192e;
+  --pm-bg: #f7f5ef;
+  --pm-text: #1f2937;
+  --pm-accent: #b45309;
 }
 
 body {
   color: var(--pm-text);
-  background: #fff;
+  background: radial-gradient(circle at 20% 0%, #fff9eb 0%, var(--pm-bg) 55%);
 }
 
 a {
@@ -14,7 +14,7 @@ a {
 }
 
 a:hover {
-  color: #751322;
+  color: #7c2d12;
 }
 
 .navbar {
@@ -29,10 +29,18 @@ main.content {
   max-width: 860px;
 }
 
+.about-photo {
+  display: block;
+  width: 360px;
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 1.5rem;
+}
+
 h1,
 h2,
 h3 {
-  color: #222;
+  color: var(--pm-text);
 }
 
 .listing {
