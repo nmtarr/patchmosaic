@@ -1,19 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://patchmosaic.org/index.html</loc>
-    <lastmod>2026-12-28T18:50:38.460Z</lastmod>
+    <loc>https://patchmosaic.org/posts/2026-12-23-lanternfly/index.html</loc>
+    <lastmod>2026-12-28T21:42:06.647Z</lastmod>
   </url>
   <url>
-    <loc>https://patchmosaic.org/posts/2026-12-23-lanternfly/index.html</loc>
-    <lastmod>2026-12-28T18:50:38.462Z</lastmod>
+    <loc>https://patchmosaic.org/index.html</loc>
+    <lastmod>2026-12-28T21:42:06.645Z</lastmod>
   </url>
   <url>
     <loc>https://patchmosaic.org/about.html</loc>
-    <lastmod>2026-12-28T18:50:38.460Z</lastmod>
+    <lastmod>2026-12-28T21:42:06.644Z</lastmod>
+  </url>
+  <url>
+    <loc>https://patchmosaic.org/connect.html</loc>
+    <lastmod>2026-12-28T21:42:06.644Z</lastmod>
   </url>
   <url>
     <loc>https://patchmosaic.org/posts/2026-05-17-r-post/index.html</loc>
-    <lastmod>2026-12-28T18:50:38.460Z</lastmod>
+    <lastmod>2026-12-28T21:42:06.646Z</lastmod>
   </url>
 </urlset>

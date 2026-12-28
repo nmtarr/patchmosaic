@@ -5,8 +5,8 @@
 }
 
 body {
-  background: radial-gradient(circle at 20% 0%, #fff9eb 0%, var(--pm-bg) 55%);
   color: var(--pm-text);
+  background: radial-gradient(circle at 20% 0%, #fff9eb 0%, var(--pm-bg) 55%);
 }
 
 a {
@@ -15,6 +15,36 @@ a {
 
 a:hover {
   color: #7c2d12;
+}
+
+.navbar {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.navbar-brand {
+  font-weight: 600;
+}
+
+main.content {
+  max-width: 860px;
+}
+
+.about-photo {
+  display: block;
+  width: 360px;
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 1.5rem;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--pm-text);
+}
+
+.listing {
+  margin-top: 1.5rem;
 }
 
 .cell-output-stdout pre {

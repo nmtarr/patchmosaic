@@ -1,12 +1,5 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Patch Mosaic Blog",
-    "section": "",
-    "text": "This blog explores what public biodiversity and environmental data can tell us about wildlife, landscapes, and conservation, with a focus on North Carolina. More about me.\n\nLatest Posts\n\nSpotted Lanternfly in North Carolina\nR Markdown Post"
-  },
-  {
     "objectID": "posts/2026-12-23-lanternfly/index.html",
     "href": "posts/2026-12-23-lanternfly/index.html",
     "title": "Spotted Lanternfly Lycorma delicatula Observations from GBIF.org for North Carolina, USA",
@@ -42,11 +35,53 @@
     "text": "Citations\n\n\nGBIF.org (24 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.tstdpy\niNaturalist contributors, iNaturalist (2026). iNaturalist Research-grade Observations. iNaturalist.org. Occurrence dataset https://doi.org/10.15468/ab3s5x accessed via GBIF.org on 2026-12-24."
   },
   {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Patch Mosaic Blog",
+    "section": "",
+    "text": "This blog explores what public biodiversity and environmental data can reveal about wildlife, landscapes, and conservation, with a focus on North Carolina.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSpotted Lanternfly Lycorma delicatula Observations from GBIF.org for North Carolina, USA\n\n\n\n\n\n\n\n\n\n\nDec 24, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nNorth Carolina Warbler Breeding Phenology\n\n\n\n\n\n\n\n\n\n\nMay 17, 2026\n\n\n\n\n\nNo matching items"
+  },
+  {
     "objectID": "about.html",
     "href": "about.html",
-    "title": "About",
+    "title": "Nathan M. Tarr",
     "section": "",
-    "text": "This website features personal projects that build on my work experience in conservation biogeography. I’m currently interested in how public datasets can be tapped to answer basic questions about where species occur and changes in landscapes over time.\nI carefully consider the spatial extents and resolutions of individual projects as they relate to relevance for human perspectives and decision making, because the results of spatial investigations are often sensitive to the level of analysis. I am primarily focused on the area where I live (Carrboro, NC), but also explore questions at ecoregional, state, and national levels.\nNathan M. Tarr\n\nConnect\n\nWebsite\nMastodon\nGitHub\nORCID\nEmail: Click to reveal email"
+    "text": "Between 2005 and 2025 I worked in wildlife ecology and conservation biology as a graduate student and then research staff member in the NC Cooperative Fish and Wildlife Research Unit at North Carolina State University. I primarily worked on the Gap Analysis Project, a federal project that evaluated the spatial relationshiips between species’ habitats and protected areas. I contributed to other projects as well, including the NC Bird Atlas.\nI remain interested in how public datasets can be tapped to answer basic questions about where species occur and changes in landscapes over time. My background taught me that the results of spatial investigations are often sensitive to the level of analysis, therefore I carefully consider the spatial extents and resolutions of individual projects as they relate to relevance for human perspectives and decision making. I am primarily focused on the area where I live (Carrboro, NC), but also explore questions at ecoregional, state, and national levels.\nPast projects include:"
+  },
+  {
+    "objectID": "about.html#skills",
+    "href": "about.html#skills",
+    "title": "Nathan M. Tarr",
+    "section": "Skills",
+    "text": "Skills\nData management and analysis primarily with Python, R, SQL, Git, Conda, Jupyter Notebook, VS Code, Quarto, SQLite, PostgreSQL, SQL Server, MS Access, MongoDB, ArcGIS, QGIS."
+  },
+  {
+    "objectID": "about.html#publications",
+    "href": "about.html#publications",
+    "title": "Nathan M. Tarr",
+    "section": "Publications",
+    "text": "Publications\n\nAuthor\nORCID: 0000-0003-2925-8948\nTarr, N.M. 2025. A framework for transparent and repeatable species range maps. Journal of Fish and Wildlife Management. In review.\nRubino, M.J., McKerrow, A.J., Tarr, N.M., and S.G. Williams. 2022. Methods for evaluating Gap Analysis Project habitat distribution maps with species occurrence data: U.S. Geological Survey Techniques and Methods 2-A19. https://doi.org/10.3133/tm2A19.\nTarr, N.M., Benson, A., and M.J. Rubino. 2022. Wildlife Wrangler: A high-level data processing framework that supports the utilization of species occurrence data for biogeographical analyses. Biodiversity Information Science and Standards 6:e93823. https://doi.org/10.3897/biss.6.93823.\nTarr, N.M. 2019. Demonstrating a conceptual model for multispecies landscape pattern indices in landscape conservation. Landscape Ecology. https://doi.org/10.1007/s10980-019-00888-7. 2019 Best Article Award in Landscape Ecology Honorable Mention.\nGergely, K.J., Boykin, K.G., McKerrow, A.J., Rubino, M.J., Tarr, N.M., and S.G. Williams. 2019. Gap Analysis Project (GAP) terrestrial vertebrate species richness maps for the conterminous U.S.: U.S. Geological Survey Scientific Investigations Report 2019–5034. https://doi.org/10.3133/sir20195034.\nDuden, A.S., Rubino, M.J., Tarr, N.M., Verweij, P.A., Faaij, A.P.C., and F. van der Hilst. 2018. Impact of increased wood pellet demand on biodiversity in the southeastern US. GCB Bioenergy. https://doi.org/10.1111/gcbb.12554.\nMcKerrow, A.J., Tarr, N.M., Rubino, M.J., and S.G. Williams. 2018. Patterns of species richness hotspots and estimates of their protection are sensitive to spatial resolution. Diversity and Distributions. https://doi.org/10.1111/ddi.12779.\nTarr, N.M., Rubino, M.J., Costanza, J., McKerrow, A., Collazo, J., and R. Abt. 2016. Projected gains and losses of wildlife habitat from bioenergy-induced landscape change. GCB Bioenergy. https://doi.org/10.1111/gcbb.12383.\nNorth Carolina Wildlife Resources Commission. 2012. Conservation recommendations for priority terrestrial wildlife species and habitats in North Carolina. PDF.\nTarr, N.M., Simons, T.R., and K. H. Pollock. 2010. An experimental assessment of vehicle disturbance effects on migratory shorebirds. Journal of Wildlife Management 74(8):1776–1783. https://doi.org/10.2193/2009-105.\nTarr, N.M. 2008. Fall migration and vehicle disturbance of shorebirds at South Core Banks, North Carolina. Master’s thesis, North Carolina State University, Raleigh, NC. PDF.\n\n\nReviewer\n\nThe Wildlife Society Bulletin, 2019\nThe Journal of Wildlife Management, 2015\nBiological Conservation, 2010"
+  },
+  {
+    "objectID": "about.html#software",
+    "href": "about.html#software",
+    "title": "Nathan M. Tarr",
+    "section": "Software",
+    "text": "Software\n\nTarr, N.M., Anderson, S., Pearson, S., Carpenter, J., and Chen, E. 2024. NC Bird Atlas Data Exploration Code. R software repository. GitHub repository.\nTarr, N.M., McKerrow, A.J., and M.J. Rubino. 2021. The Wildlife Wrangler. U.S. Geological Survey software release. https://doi.org/10.5066/P98K7E93."
+  },
+  {
+    "objectID": "about.html#presentations",
+    "href": "about.html#presentations",
+    "title": "Nathan M. Tarr",
+    "section": "Presentations",
+    "text": "Presentations\n\nTarr, N.M. 2025. A framework for transparent and repeatable species range maps. Southeast Conservation Adaptation Strategy Third Thursday Forum Webinar.\nTarr, N.M. 2025. A framework for transparent and reproducible species range maps. IALE-North America Annual Meeting. Raleigh, NC.\nEmily Nastase, E., Hostetter, N., Tarr, N., Anderson, S., Kelly, C., Schweitzer, S., and J. Collazo. 2025. Integrated regional dynamic occupancy models inform local predictions of songbird occupancy following landscape-scale disturbance. IALE-North America Annual Meeting. Raleigh, NC.\nTarr, N.M., and M.J. Rubino. 2022. Transparent, semi-automated screening of species occurrence records for distribution models. IALE-North America Annual Meeting. Virtual Remote Conference.\nTarr, N.M., Benson, A., and M. Rubino. 2022. Wildlife Wrangler: A high-level data processing framework that supports the utilization of species occurrence data for biogeographical analyses. Biodiversity Information Standards Annual Meeting. Sophia, Bulgaria.\nTarr, N.M., Rubino, M.J., and A. McKerrow. 2021. The Wildlife Wrangler: An open-source framework for ensuring transparency and repeatability when curating species occurrence record datasets. USGS Open-source Software Group.\nTarr, N.M., Rubino, M.J., and S.J. Williams. 2020. Building transparency into species range maps. IALE-North America Annual Meeting. Virtual Remote Conference.\nTarr, N.M., Rubino, M.J., and S.J. Williams. 2019. Transparent, automated screening of species occurrence records for distribution models. The Wildlife Society. Reno, NV.\nTarr, N.M. 2019. Updates and applications of Gap Analysis Project data. South Atlantic Landscape Conservation Cooperative Third Thursday Forum Webinar.\nTarr, N.M. 2019. Diverse effects of biomass production on landscapes and wildlife habitat amount in North Carolina. North Carolina Sandhills Conservation Partnership Meeting, Southern Pines, NC.\nTarr, N.M. and M. Rubino. 2018. USGS Gap Analysis Project habitat maps: Prospects for multi-species, multi-scale assessments of habitat fragmentation. US Regional Association of the International Association for Landscape Ecology, Chicago, IL.\nDuden, A., Rubino, M., Tarr, N.M., Verweij, P.A., Faaij, A., and F. van der Hilst. 2018. The impact of wood pellet demand on biodiversity in the southeastern US. US Regional Association of the International Association for Landscape Ecology, Chicago, IL.\nDuden, A., Rubino, M., Tarr, N.M., Verweij, P.A., and F. van der Hilst. 2017. Impacts of wood pellet demand on biodiversity in the southeastern US. Ecosystem Services Partnership 9 World Conference, Shenzhen, China.\nTarr, N., J. Costanza, M. Rubino, R. Abt, A. McKerrow, and J. Collazo. 2016. Modeling the effects of biomass production on landscapes and wildlife habitat. US Regional Association of the International Association for Landscape Ecology, Asheville, NC.\nTerando, A., Costanza, J., Tarr, N., Abt, R., and M. Rubino. 2015. Modeling the local ecological response to regional landscape and global change forcings: A case study of bioenergy in North Carolina. Poster presentation. American Geophysical Union, San Francisco, CA.\nTarr, N.M. and T.R. Simons. 2015. Vehicle disturbance of nonbreeding shorebirds at South Core Banks, North Carolina. Burlington Bird Club, Greensboro, NC.\nCostanza, J., N. M. Tarr, M. J. Rubino, A.C. Drew, R. Abt, A. McKerrow, and J. Collazo. 2014. Assessing habitat impacts of potential biofuels production scenarios in North Carolina. North American Congress for Conservation Biology, Missoula, MT.\nRubino, M. J., J. Aycrigg, A. McKerrow, N. M. Tarr, K. Boykin, and J. Lonneker. 2013. Habitat modeling efforts of the Gap Analysis Program. Poster presentation. North American Congress for Conservation Biology, Missoula, MT.\nTarr, N.M., J. Aycrigg, A. McKerrow, M. J. Rubino, K. Boykin, and J. Lonneker. 2013. Habitat modeling efforts of the Gap Analysis Program. Poster presentation. American Ornithologists’ Union and Cooper Ornithological Society, Chicago, IL.\nTarr, N.M., J. Aycrigg, A. McKerrow, M. J. Rubino, K. Boykin, and J. Lonneker. 2012. The Gap Analysis Program: National databases for enhancing bird conservation. North American Ornithological Conference, Vancouver, BC, Canada.\nTarr, N.M. and T.R. Simons. 2009. Vehicle disturbance of nonbreeding shorebirds at South Core Banks, North Carolina. Piedmont Bird Club, Greensboro, NC.\nTarr, N.M. and T.R. Simons. 2008. Vehicle disturbance of nonbreeding shorebirds at South Core Banks, North Carolina. North Carolina Partners in Flight, Conover, NC.\nTarr, N.M., T. R. Simons, and K. H. Pollock. 2008. The effects of off-road vehicle disturbance on nonbreeding shorebird behavior and habitat use. Poster presentation. American Ornithologists’ Union and Cooper Ornithological Society, Portland, OR.\nTarr, N.M. and T. R. Simons. 2008. ORV disturbance and fall waterbird migration at Cape Lookout National Seashore, North Carolina. North Carolina Colonial Waterbird Working Group, Swansboro, NC.\nO’Connell, A. F., T. R. Simons, A. Waldstein, S. Schulte, and N. M. Tarr. 2008. Raccoon ecology and protected species management at Cape Lookout National Seashore, North Carolina. US Geological Survey’s New England Disciplines Management Council (NEDMAC) Science Forum, Troy, NY.\nTarr, N.M. and T. R. Simons. 2007. ORV disturbance and wintering shorebirds. North Carolina Colonial Waterbird Working Group, Swansboro, NC.\nTarr, N.M. 2001. Surveying the birds of Mears Fork Creek. Piedmont Bird Club, Greensboro, NC."
+  },
+  {
+    "objectID": "connect.html",
+    "href": "connect.html",
+    "title": "Connect",
+    "section": "",
+    "text": "BlueSky\nMastodon\nGitHub\nORCID\nEmail: Click to reveal email"
   },
   {
     "objectID": "posts/2026-05-17-r-post/index.html",
