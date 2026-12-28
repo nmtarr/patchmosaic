@@ -17,10 +17,3 @@ Past projects include:
 - Developing novel, multispecies landscape pattern metrics that incorporate diverse species' habitat requirements and spatial ecologies.
 
 My technical skillset encompasses Python, R, SQL, Git, Conda, and various database systems (SQLite, SQL Server, MS Access, MongoDB) for spatial analyses. I have experience designing, developing, and implementing data analysis pipelines, spatial models, and software tools (e.g., Wildlife Wrangler) to support national, regional, and statewide initiatives.
-
-## Organizations
-
-- [Biodiversity and Spatial Information Center](http://www.basic.ncsu.edu/)
-- [NC Cooperative Fish and Wildlife Research Unit](http://appliedecology.cals.ncsu.edu/nccoopunit/)
-- [National Gap Analysis Program](http://gapanalysis.usgs.gov)
-- [Applied Ecology](https://appliedecology.cals.ncsu.edu/)
