@@ -16,3 +16,19 @@ a {
 a:hover {
   color: #7c2d12;
 }
+
+.cell-output-stdout pre {
+  font-family: inherit;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.cell-output-stdout pre code {
+  font-family: inherit;
+}
+
+.cell[data-tags*="pink-cell"] {
+  background: #fff0f5;
+  border-radius: 0.35rem;
+  padding: 0.75rem;
+}
