@@ -10,16 +10,14 @@ project:
     - CNAME
 
 website:
-  title: "Nathan M. Tarr"
+  title: "Patch Mosaic Blog"
   site-url: "https://patchmosaic.org"
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - href: blog.qmd
-        text: Blog
-      - href: works.qmd
-        text: Works
+      - href: about.qmd
+        text: About Me
       - href: connect.qmd
         text: Connect
 
