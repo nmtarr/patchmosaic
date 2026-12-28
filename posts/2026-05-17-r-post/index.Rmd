@@ -44,4 +44,4 @@ breeding_boxplot(species = "Black-throated Blue Warbler",
                  type = "non-interactive")
 ```
 
-![](plot.png)
+![](plot.png){width=70%}
