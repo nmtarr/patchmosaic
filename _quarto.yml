@@ -10,7 +10,7 @@ project:
     - CNAME
 
 website:
-  title: "Patch Mosaic Blog"
+  title: "Patch Mosaic"
   site-url: "https://patchmosaic.org"
   navbar:
     left:

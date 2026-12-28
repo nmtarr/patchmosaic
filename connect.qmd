@@ -1,7 +1,6 @@
 ---
 title: "Connect"
 ---
-- [Website](https://nmtarr.wordpress.ncsu.edu/)
 - [Mastodon](https://birdon.social/@patchmosaic)
 - [GitHub](https://github.com/nmtarr)
 - [ORCID](https://orcid.org/0000-0003-2925-8948)
