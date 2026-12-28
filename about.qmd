@@ -1,9 +1,7 @@
 ---
 title: "About Me"
 ---
-I spent 20 years working in wildlife ecology and conservation biology as a research staff member in the NC Cooperative Fish and Wildlife Research Unit at North Carolina State University. I primarily worked on a federal project that evaluated the spatial distributions of species and protected areas. I contributed to other projects as well, including the NC Bird Atlas. I am currently interested in how public datasets can be tapped to answer basic questions about where species occur and changes in landscapes over time. My background taught me that the results of spatial investigations are often sensitive to the level of analysis, therefore I carefully consider the spatial extents and resolutions of individual projects as they relate to relevance for human perspectives and decision making. I am primarily focused on the area where I live (Carrboro, NC), but alsoexplore questions at ecoregional, state, and national levels. 
-
-I am interested in the synthesis, analysis, and application of information to support decision-making. To date, my work has focused on wildlife geographies and habitat requirements for conservation and management, combining technical skills with expertise in wildlife and landscape ecology.
+Between 2005 and 2025 I worked in wildlife ecology and conservation biology as a graduate student and then research staff member in the NC Cooperative Fish and Wildlife Research Unit at North Carolina State University. I primarily worked on the Gap Analysis Project, a federal project that evaluated the spatial relationshiips between species' habitats and protected areas. I contributed to other projects as well, including the NC Bird Atlas. I remain interested in how public datasets can be tapped to answer basic questions about where species occur and changes in landscapes over time. My background taught me that the results of spatial investigations are often sensitive to the level of analysis, therefore I carefully consider the spatial extents and resolutions of individual projects as they relate to relevance for human perspectives and decision making. I am primarily focused on the area where I live (Carrboro, NC), but also explore questions at ecoregional, state, and national levels. 
 
 Past projects include:
 
@@ -17,7 +15,8 @@ Past projects include:
 - Linking projected landscape changes induced by European demand for wood pellets to patterns in wildlife biodiversity.
 - Developing novel, multispecies landscape pattern metrics that incorporate diverse species' habitat requirements and spatial ecologies.
 
-My technical skillset encompasses Python, R, SQL, Git, Conda, and various database systems (SQLite, SQL Server, MS Access, MongoDB) for spatial analyses. I have experience designing, developing, and implementing data analysis pipelines, spatial models, and software tools (e.g., Wildlife Wrangler) to support national, regional, and statewide initiatives.
+## Skills
+Data management and analysis primarily with Python, R, SQL, Git, Conda, Jupyter Notebook, VS Code, Quarto, SQLite, PostgreSQL, SQL Server, MS Access, MongoDB, ArcGIS, QGIS.
 
 ## Publications
 
@@ -53,6 +52,11 @@ North Carolina Wildlife Resources Commission. 2012. *Conservation recommendation
 - *The Journal of Wildlife Management*, 2015
 - *Biological Conservation*, 2010
 
+## Software
+
+- **Tarr, N.M.**, Anderson, S., Pearson, S., Carpenter, J., and Chen, E. 2024. NC Bird Atlas Data Exploration Code. R software repository. [GitHub repository](https://github.com/ncbirdconservation/NCBA).
+- **Tarr, N.M.**, McKerrow, A.J., and M.J. Rubino. 2021. The Wildlife Wrangler. U.S. Geological Survey software release. [https://doi.org/10.5066/P98K7E93](https://doi.org/10.5066/P98K7E93).
+
 ## Presentations
 
 - **Tarr, N.M.** 2025. A framework for transparent and repeatable species range maps. Southeast Conservation Adaptation Strategy Third Thursday Forum Webinar.
@@ -82,8 +86,3 @@ North Carolina Wildlife Resources Commission. 2012. *Conservation recommendation
 - O'Connell, A. F., T. R. Simons, A. Waldstein, S. Schulte, and **N. M. Tarr**. 2008. Raccoon ecology and protected species management at Cape Lookout National Seashore, North Carolina. US Geological Survey's New England Disciplines Management Council (NEDMAC) Science Forum, Troy, NY.
 - **Tarr, N.M.** and T. R. Simons. 2007. ORV disturbance and wintering shorebirds. North Carolina Colonial Waterbird Working Group, Swansboro, NC.
 - **Tarr, N.M.** 2001. Surveying the birds of Mears Fork Creek. Piedmont Bird Club, Greensboro, NC.
-
-## Software
-
-- **Tarr, N.M.**, Anderson, S., Pearson, S., Carpenter, J., and Chen, E. 2024. NC Bird Atlas Data Exploration Code. R software repository. [GitHub repository](https://github.com/ncbirdconservation/NCBA).
-- **Tarr, N.M.**, McKerrow, A.J., and M.J. Rubino. 2021. The Wildlife Wrangler. U.S. Geological Survey software release. [https://doi.org/10.5066/P98K7E93](https://doi.org/10.5066/P98K7E93).
