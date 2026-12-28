@@ -16,20 +16,12 @@ website:
     left:
       - href: index.qmd
         text: Home
-      - href: experience.qmd
-        text: Experience
-      - href: publications.qmd
-        text: Publications
-      - href: presentations.qmd
-        text: Presentations
-      - href: membership-activity.qmd
-        text: Membership & Activity
-      - href: software.qmd
-        text: Software
       - href: blog.qmd
         text: Blog
-      - href: contact.qmd
-        text: Contact
+      - href: works.qmd
+        text: Works
+      - href: connect.qmd
+        text: Connect
 
 format:
   html:
