@@ -1,12 +1,12 @@
 :root {
-  --pm-bg: #f7f5ef;
-  --pm-text: #1f2937;
-  --pm-accent: #b45309;
+  --pm-text: #222;
+  --pm-muted: #666;
+  --pm-accent: #a6192e;
 }
 
 body {
-  background: radial-gradient(circle at 20% 0%, #fff9eb 0%, var(--pm-bg) 55%);
   color: var(--pm-text);
+  background: #fff;
 }
 
 a {
@@ -14,7 +14,29 @@ a {
 }
 
 a:hover {
-  color: #7c2d12;
+  color: #751322;
+}
+
+.navbar {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.navbar-brand {
+  font-weight: 600;
+}
+
+main.content {
+  max-width: 860px;
+}
+
+h1,
+h2,
+h3 {
+  color: #222;
+}
+
+.listing {
+  margin-top: 1.5rem;
 }
 
 .cell-output-stdout pre {

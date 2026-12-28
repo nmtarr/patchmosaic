@@ -1,29 +1,41 @@
 project:
   type: website
   output-dir: _site
+  render:
+    - "**/*.qmd"
+    - "**/*.ipynb"
+    - "**/*.Rmd"
+    - "!posts/2026-05-17-r-post/index.Rmd"
   resources:
     - CNAME
 
 website:
-  title: "Patch Mosaic"
+  title: "Nathan M. Tarr"
   site-url: "https://patchmosaic.org"
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - href: about.qmd
-      - text: Posts
-        menu:
-          - href: posts/2026-12-23-lanternfly/index.ipynb
-            text: Spotted Lanternfly in North Carolina
-          - href: posts/2026-05-17-r-post/index.Rmd
-            text: R Markdown Post
+      - href: experience.qmd
+        text: Experience
+      - href: publications.qmd
+        text: Publications
+      - href: presentations.qmd
+        text: Presentations
+      - href: membership-activity.qmd
+        text: Membership & Activity
+      - href: software.qmd
+        text: Software
+      - href: blog.qmd
+        text: Blog
+      - href: contact.qmd
+        text: Contact
 
 format:
   html:
     theme: cosmo
     css: styles.css
-    toc: true
+    toc: false
 
 execute:
   freeze: auto

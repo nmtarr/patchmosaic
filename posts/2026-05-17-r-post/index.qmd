@@ -1,5 +1,6 @@
 ---
 title: "North Carolina Warbler Breeding Phenology"
+date: 2026-05-17
 format: html
 execute:
   enabled: false

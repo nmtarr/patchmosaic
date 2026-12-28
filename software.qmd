@@ -1,0 +1,6 @@
+---
+title: "Software"
+---
+
+- **Tarr, N.M.**, Anderson, S., Pearson, S., Carpenter, J., and Chen, E. 2024. NC Bird Atlas Data Exploration Code. R software repository. [GitHub repository](https://github.com/ncbirdconservation/NCBA).
+- **Tarr, N.M.**, McKerrow, A.J., and M.J. Rubino. 2021. The Wildlife Wrangler. U.S. Geological Survey software release. [https://doi.org/10.5066/P98K7E93](https://doi.org/10.5066/P98K7E93).
