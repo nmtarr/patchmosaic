@@ -12,7 +12,6 @@ website:
       - href: index.qmd
         text: Home
       - href: about.qmd
-        text: About
       - text: Posts
         menu:
           - href: posts/2026-12-23-lanternfly/index.ipynb
