@@ -6,9 +6,10 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="dcterms.date" content="2026-05-17">
+<meta name="author" content="Nathan M. Tarr">
+<meta name="dcterms.date" content="2026-12-30">
 
-<title>North Carolina Warbler Breeding Phenology – Patch Mosaic</title>
+<title>Breeding Phenology in Orange County, North Carolina for Selected Bird Species – Patch Mosaic</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -26,41 +27,6 @@ ul.task-list li input[type="checkbox"] {
   width: 0.8em;
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
-}
-/* CSS for syntax highlighting */
-html { -webkit-text-size-adjust: 100%; }
-pre > code.sourceCode { white-space: pre; position: relative; }
-pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
-pre > code.sourceCode > span:empty { height: 1.2em; }
-.sourceCode { overflow: visible; }
-code.sourceCode > span { color: inherit; text-decoration: inherit; }
-div.sourceCode { margin: 1em 0; }
-pre.sourceCode { margin: 0; }
-@media screen {
-div.sourceCode { overflow: auto; }
-}
-@media print {
-pre > code.sourceCode { white-space: pre-wrap; }
-pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
-}
-pre.numberSource code
-  { counter-reset: source-line 0; }
-pre.numberSource code > span
-  { position: relative; left: -4em; counter-increment: source-line; }
-pre.numberSource code > span > a:first-child::before
-  { content: counter(source-line);
-    position: relative; left: -1em; text-align: right; vertical-align: baseline;
-    border: none; display: inline-block;
-    -webkit-touch-callout: none; -webkit-user-select: none;
-    -khtml-user-select: none; -moz-user-select: none;
-    -ms-user-select: none; user-select: none;
-    padding: 0 4px; width: 4em;
-  }
-pre.numberSource { margin-left: 3em;  padding-left: 4px; }
-div.sourceCode
-  {   }
-@media screen {
-pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
 }
 </style>
 
@@ -161,18 +127,24 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">North Carolina Warbler Breeding Phenology</h1>
+<h1 class="title">Breeding Phenology in Orange County, North Carolina for Selected Bird Species</h1>
 </div>
 
 
 
 <div class="quarto-title-meta">
 
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Nathan M. Tarr </p>
+          </div>
+  </div>
     
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">May 17, 2026</p>
+      <p class="date">December 30, 2026</p>
     </div>
   </div>
   
@@ -184,24 +156,170 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>records <span class="ot">&lt;-</span> <span class="fu">get_observations</span>(<span class="at">species =</span> <span class="st">"Black-throated Blue Warbler"</span>,</span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>                            <span class="at">database =</span> <span class="st">"EBD"</span>,</span>
-<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>                            <span class="at">project =</span> <span class="st">"EBIRD_ATL_NC"</span>,</span>
-<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>                            <span class="at">EBD_fields_only =</span> <span class="cn">FALSE</span>) <span class="sc">%&gt;%</span></span>
-<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">to_EBD_format</span>(<span class="at">drop =</span> <span class="cn">FALSE</span>) <span class="sc">%&gt;%</span></span>
-<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">auk_unique</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</div>
-<div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>records</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</div>
-<section id="summary" class="level2">
-<h2 class="anchored" data-anchor-id="summary">Summary</h2>
-<p>This post explores the breeding phenology of the North Carolina Warblers.</p>
+<p>This post presents data summaries showing the timing (phenology) of breeding in Orange County, NC for various species based on North Carolina Bird Atlas (NCBA) data. The NCBA collected observations of breeding activity from 2021 to 2026 by asking participants to submit observations via the eBird app by associating breeding codes with observations. Codes are grouped by the strength of the evidence, from possible to confirmed breeding:</p>
+<section id="possible" class="level3">
+<h3 class="anchored" data-anchor-id="possible">Possible</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Code</th>
+<th style="text-align: left;">Evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>H</strong></td>
+<td style="text-align: left;">Adult in suitable nesting habitat during its breeding season.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>S</strong></td>
+<td style="text-align: left;">Singing or giving a mating-related vocalization in suitable nesting habitat.</td>
+</tr>
+</tbody>
+</table>
 </section>
-<section id="example-plot" class="level2">
-<h2 class="anchored" data-anchor-id="example-plot">Example plot</h2>
-<p><img src="plot.png" class="img-fluid"></p>
+<section id="probable" class="level3">
+<h3 class="anchored" data-anchor-id="probable">Probable</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Code</th>
+<th style="text-align: left;">Evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>S7</strong></td>
+<td style="text-align: left;">Singing individual at the same location on at least two occasions, seven or more days apart, in the same breeding season.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>M</strong></td>
+<td style="text-align: left;">Seven or more singing or territorial birds detected in a block during one breeding season.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>P</strong></td>
+<td style="text-align: left;">A likely mated pair in suitable nesting habitat.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>T</strong></td>
+<td style="text-align: left;">Territorial defense, such as chasing or fighting.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>C</strong></td>
+<td style="text-align: left;">Courtship, display, or copulation.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>N</strong></td>
+<td style="text-align: left;">Repeated visits to a probable nest site.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>A</strong></td>
+<td style="text-align: left;">Agitated behavior or alarm calls suggesting a nest or young nearby.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>B</strong></td>
+<td style="text-align: left;">Wren nest-building or woodpecker cavity excavation.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="confirmed" class="level3">
+<h3 class="anchored" data-anchor-id="confirmed">Confirmed</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Code</th>
+<th style="text-align: left;">Evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>PE</strong></td>
+<td style="text-align: left;">Physiological evidence of breeding, typically observed in-hand.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>CN</strong></td>
+<td style="text-align: left;">Adult carrying nesting material toward an unseen nest.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>NB</strong></td>
+<td style="text-align: left;">Nest-building observed at the nest site (except wrens and woodpeckers).</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>DD</strong></td>
+<td style="text-align: left;">Distraction display intended to draw attention away from a nest or young.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>UN</strong></td>
+<td style="text-align: left;">Used nest found; species and use during the Atlas period must be certain.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>ON</strong></td>
+<td style="text-align: left;">Occupied nest, such as an adult incubating or entering and remaining at the nest.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>FL</strong></td>
+<td style="text-align: left;">Recently fledged or downy young still dependent on adults.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>CF</strong></td>
+<td style="text-align: left;">Adult carrying food for young or an incubating partner.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>FY</strong></td>
+<td style="text-align: left;">Adult feeding young that have left the nest.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>FS</strong></td>
+<td style="text-align: left;">Adult carrying a fecal sac or eggshell fragments away from the nest.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>NE</strong></td>
+<td style="text-align: left;">Nest with eggs.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>NY</strong></td>
+<td style="text-align: left;">Nest with young.</td>
+</tr>
+</tbody>
+</table>
+<p>Data were downloaded from <a href="https://science.ebird.org/use-ebird-data/download-ebird-data-products">ebird</a> and summarized with the <a href="https://github.com/ncbirdconservation/NCBA">NCBA R package</a> as boxplots. Boxplots present the median, 25th quartiles, range, and outliers of data points, which are days of the year in these summaries (<a href="https://r-graph-gallery.com/boxplot.html">boxplots in R</a>). Note that data are presented as they exist in the eBird Basic Dataset; I did not make any changes to the provided records.</p>
+</section>
+<section id="red-headed-woodpecker" class="level2">
+<h2 class="anchored" data-anchor-id="red-headed-woodpecker">Red-headed Woodpecker</h2>
+<div id="94693926" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;vscode&quot;,&quot;value&quot;:{&quot;languageId&quot;:&quot;r&quot;}}" data-execution_count="4">
+<div class="cell-output cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="index_files/figure-html/cell-4-output-1.png" width="420" height="420" class="figure-img"></p>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="pileated-woodpecker" class="level2">
+<h2 class="anchored" data-anchor-id="pileated-woodpecker">Pileated Woodpecker</h2>
+<div id="f6ad4982" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;vscode&quot;,&quot;value&quot;:{&quot;languageId&quot;:&quot;r&quot;}}" data-execution_count="6">
+<div class="cell-output cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="index_files/figure-html/cell-6-output-1.png" width="420" height="420" class="figure-img"></p>
+</figure>
+</div>
+</div>
+</div>
 
 
 </section>
