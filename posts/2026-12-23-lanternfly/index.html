@@ -9,7 +9,7 @@
 <meta name="author" content="Nathan M. Tarr">
 <meta name="dcterms.date" content="2026-12-24">
 
-<title>Spotted Lanternfly Lycorma delicatula Observations from GBIF.org for North Carolina, USA – Patch Mosaic</title>
+<title>Spotted Lanternfly Observations from GBIF.org for North Carolina, USA – Patch Mosaic</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-eda6d349c1577040fd99b649042f7ccb.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-294c318918178e6644cc5b7826cf49fd.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -127,7 +127,7 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Spotted Lanternfly <em>Lycorma delicatula</em> Observations from GBIF.org for North Carolina, USA</h1>
+<h1 class="title">Spotted Lanternfly Observations from GBIF.org for North Carolina, USA</h1>
 </div>
 
 
@@ -156,10 +156,11 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>The spotted lanternfly <em>Lycorma delicatula</em> is an introduced insect that is currently spreading throughout the eastern United States. Although individuals of the species are quite beautiful, their introduction to the US is both a nuisance and threat to native ecosystems and agricultural production. <a href="https://cals.cornell.edu/integrated-pest-management/outreach-education/whats-bugging-you/spotted-lanternfly">Cornell Integrated Pest Management</a> provides an excellent overview of the species biology and the threats it poses. The <a href="https://www.inaturalist.org/taxa/324726-Lycorma-delicatula">iNaturalist species page</a> also has a useful overview.</p>
-<section id="data-summary" class="level2">
-<h2 class="anchored" data-anchor-id="data-summary">Data Summary</h2>
-<div id="4b1f7ed0" class="cell" data-execution_count="33">
+<p>The spotted lanternfly <em>Lycorma delicatula</em> is an asian insect that was introduced to North America and is currently spreading throughout the eastern United States. Adults of the species are visualy striking, but their arrival is both a nuisance and threat to native ecosystems and agricultural production. <a href="https://cals.cornell.edu/integrated-pest-management/outreach-education/whats-bugging-you/spotted-lanternfly">Cornell Integrated Pest Management</a> provides an excellent overview of the species biology and the threats it poses. The <a href="https://www.inaturalist.org/taxa/324726-Lycorma-delicatula">iNaturalist species page</a> also has a useful overview.</p>
+<p>Data on spotted lanternfly observations is publicly available from the Global Biodiversity Information Facility (GBIF), which aggregates biodiversity datasets. Available datasets include those from natural history collections and community science projects, such as iNaturalist. Numerous iNaturalist participants have reported spotted lanternfly observations in NC, and I was able to use code that I developed in my time at NC State (wildlife-wrangler) to quickly retreive and process the data into some simple descriptions below.</p>
+<p>The data reveal that as of 12/24/2026, 445 spotted lanternflies had been reported. They were found in several regions of the state, but most observations were from Guilford and Forsyth Counties. They were primarily reported between April and November, and the number of observations rose sharply from 2025 to 2026. These patterns make me wonder how big the increase in sightings will be for 2027 and which counties will have first records in 2027. I plan to update this post next year to find out.</p>
+<p>I think the concentration of observations in Guilford and Forsyth Counties is intriguing because those counties have a lot of commercial and industrial activity, and they are major crossroads for roads and rail lines that link to northern and appalachian states where the species is established. Did spotted lanternflies arrive on a truck, container, or train from an infested region? Or maybe there’s a heightened interest in reporting the species in those counties that I’m unaware of…</p>
+<div id="4b1f7ed0" class="cell" data-execution_count="10">
 <div class="cell-output cell-output-display">
 <div>
 <figure class="figure">
@@ -168,7 +169,7 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div>
 </div>
-<div id="9c617a4f" class="cell" data-execution_count="34">
+<div id="9c617a4f" class="cell" data-execution_count="11">
 <div class="cell-output cell-output-display">
 <div>
 <figure class="figure">
@@ -177,15 +178,12 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div>
 </div>
-</section>
-<section id="data-description" class="level2">
-<h2 class="anchored" data-anchor-id="data-description">Data Description</h2>
-<div id="b6de699a" class="cell" data-execution_count="29">
-<div class="cell-output cell-output-stdout">
-<pre><code>445 records were available for North Carolina on 2026-12-24.</code></pre>
-</div>
-</div>
-<div id="ace5e4f1" class="cell" data-execution_count="36">
+<section id="spatial-precision-of-records" class="level2">
+<h2 class="anchored" data-anchor-id="spatial-precision-of-records">Spatial Precision of Records</h2>
+<p>Not all occurrence/observation records have the same spatial precision because of differences in observation methods, equipment used, and how individuals configure their apps (e.g., iNaturalist settings). Low spatial precision is not necessarily a problem for very coarse maps or spatial analyses, but it can introduce error and uncertainty into maps with even moderate resolutions. For example, an observer could realistically find an individual in Greensboro and report it with poor enough spatial precision that a user later could not determine whether the individual was in Guilford, Rockingham, Caswell, or Alamance County. Therefore, it is valuable for data users to understand the spatial precision of observation records and for data providers to be as precise as possible with location information and settings.</p>
+<p>So, how can we evaluate the spatial precision of occurrence records? We can represent them as polygons. Although often treated as points (or “x”’s like above) occurrence records are best represented as polygons because they represent events with geographic boundaries (“extents”)(Chapman and Wieczorek 2020). The sizes and shapes of observation extents are determined by whether the record was recorded as a point or assigned to a sampling unit (e.g.&nbsp;survey block or county). If recorded as a point, the extent is determined by the path traveled by the observer while observing, the distance at which the species can be detected under the survey methods, GPS accuracy, and the maximum possible spatial precision given the number of decimals provided by the coordinate. The “CoordinateUncertaintyInMeters” field in GBIF is reserved for these locational uncertainties, but extents are not reported for many records. When not available, locational uncertainty can be approximated by assuming and adding certain values (e.g., gps precision = 30 m and maximum possible detection distance = 5 m) and then buffering point coordinates with the distance of the locational uncertainty to determine the records “footprint”.</p>
+<p>I approximated observation footprints of the NC spotted lanternfly records from GBIF by applying uncertainty buffers around the provided coordinates. In the map below, extremely precise records have such small footprints that they are virtually unseeable, whereas the uncertainty around imprecise records is clear by the large diameters of their circles. These are the same records that were mapped above with an “x”.</p>
+<div id="809c1fb2" class="cell" data-execution_count="13">
 <div class="cell-output cell-output-display">
 <div>
 <figure class="figure">
@@ -194,7 +192,8 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div>
 </div>
-<div id="809c1fb2" class="cell" data-execution_count="30">
+<p>I think the footprint map shows that there is considerable spatial uncertainty surrounding where spotted lanternflies have been found. If data collectors were to provide better precision, their data would be more useful for county-level maps. However, the boxplot of buffer lengths (locational uncertainty) below shows that most records have fairly high spatial precision. Nevertheless, I think this is a good reminder for community scientists to understand spatial precision and be mindful of what they are providing in order to maximize the value of their observations.</p>
+<div id="ccda5984" class="cell" data-execution_count="17">
 <div class="cell-output cell-output-display">
 <div>
 <figure class="figure">
@@ -204,11 +203,22 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div>
 </section>
-<section id="thank-you-to-the-inaturalists-who-contributed-spotted-lanternfly-observations" class="level2">
-<h2 class="anchored" data-anchor-id="thank-you-to-the-inaturalists-who-contributed-spotted-lanternfly-observations">Thank you to the iNaturalists who contributed spotted lanternfly observations</h2>
-<div id="da48cf35" class="cell" data-execution_count="31">
+<section id="references" class="level2">
+<h2 class="anchored" data-anchor-id="references">References</h2>
+<p>Chapman AD, Wieczorek JR. 2020. Georeferencing Best Practices. GBIF Secretariat. Available: doi:10.15468/doc-gg7h-s853.</p>
+<div id="4b4fb350" class="cell" data-execution_count="15">
 <div class="cell-output cell-output-stdout">
-<pre><code>Abbi Rachele, Abby, Abby H, AdrianAndreescu, Adrien Cholula, Adrienne Collins, Adrienne van den Beemt, Aeran Coughlin
+<pre><code>GBIF.org (24 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.tstdpy
+iNaturalist contributors, iNaturalist (2026). iNaturalist Research-grade Observations. iNaturalist.org. Occurrence dataset https://doi.org/10.15468/ab3s5x accessed via GBIF.org on 2026-12-24.</code></pre>
+</div>
+</div>
+<section id="data-providers" class="level3">
+<h3 class="anchored" data-anchor-id="data-providers">Data Providers</h3>
+<div id="859f3626" class="cell" data-execution_count="18">
+<div class="cell-output cell-output-stdout">
+<pre><code>iNaturalists who contributed spotted lanternfly observations:
+
+Abbi Rachele, Abby, Abby H, AdrianAndreescu, Adrien Cholula, Adrienne Collins, Adrienne van den Beemt, Aeran Coughlin
 Al Amaya, Alejandro Zayas-Ramos, Alex, Alex Imán, Alexis Dodd, Ali, Alison Northup, Allen Hurlbert
 Andrew Keziah, Ann Walter-Fromson, Anthony J. Mills, Aqkslsoszn, Archer Jones, Ari Puentes, Audrey Lewis, Austin Speas
 Brandon Wheeler, Bryan Raynor, Cameron Cooper, Carole Bloom, Caroline Wolfe-Merritt, Charity Trivett, Cheese n' Quackers, Cheri Thomas
@@ -249,17 +259,9 @@ tsqaaalarab, uncgnocturnalinsectbiodiversity, wathog, weezy65, wheellbug, wheren
 willhorton, wkelly63, wrenbear, yaodaniel, zsmcdermott</code></pre>
 </div>
 </div>
+
+
 </section>
-<section id="citations" class="level2">
-<h2 class="anchored" data-anchor-id="citations">Citations</h2>
-<div id="4b4fb350" class="cell" data-execution_count="32">
-<div class="cell-output cell-output-stdout">
-<pre><code>GBIF.org (24 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.tstdpy
-iNaturalist contributors, iNaturalist (2026). iNaturalist Research-grade Observations. iNaturalist.org. Occurrence dataset https://doi.org/10.15468/ab3s5x accessed via GBIF.org on 2026-12-24.</code></pre>
-</div>
-</div>
-
-
 </section>
 
 </main> <!-- /main -->
