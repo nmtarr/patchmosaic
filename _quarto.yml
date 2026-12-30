@@ -5,7 +5,6 @@ project:
     - "**/*.qmd"
     - "**/*.ipynb"
     - "**/*.Rmd"
-    - "!posts/2026-12-30-warbler-phenology/index.Rmd"
   resources:
     - CNAME
 
